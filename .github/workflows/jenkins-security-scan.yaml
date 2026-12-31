@@ -43,6 +43,7 @@ jobs:
             google-maven-central:https://maven-central.storage-download.googleapis.com/maven2/:false
             repo.jenkins-ci.org:https://repo.jenkins-ci.org/public/:false
           mvn-repositories-prioritize-central: false
+          show-download-progress: true
 
       # setup-java only restores exact matches, so a pull request changing any pom.xml would download everything again.
       # Start those from the most recent cache instead, which is usually the one from the base branch.
