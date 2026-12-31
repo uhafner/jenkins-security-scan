@@ -1,4 +1,4 @@
-name: "D v2.6.0 fills cache"
+name: "E fallback with cache"
 on: push
 permissions:
   security-events: write
@@ -6,7 +6,7 @@ permissions:
   actions: read
 jobs:
   security-scan:
-    uses: jenkins-infra/jenkins-security-scan/.github/workflows/jenkins-security-scan.yaml@v2.6.0
+    uses: uhafner/jenkins-security-scan/.github/workflows/jenkins-security-scan.yaml@test/fallback-with-log
     with:
       java-version: 21
       java-cache: maven
