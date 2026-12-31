@@ -1,0 +1,11 @@
+name: "C fallback with log"
+on: push
+permissions:
+  security-events: write
+  contents: read
+  actions: read
+jobs:
+  security-scan:
+    uses: uhafner/jenkins-security-scan/.github/workflows/jenkins-security-scan.yaml@test/fallback-with-log
+    with:
+      java-version: 21

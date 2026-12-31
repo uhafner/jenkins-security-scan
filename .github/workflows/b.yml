@@ -1,0 +1,11 @@
+name: "B fallback"
+on: push
+permissions:
+  security-events: write
+  contents: read
+  actions: read
+jobs:
+  security-scan:
+    uses: uhafner/jenkins-security-scan/.github/workflows/jenkins-security-scan.yaml@fallback-to-maven-central
+    with:
+      java-version: 21
